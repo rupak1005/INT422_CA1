@@ -1,0 +1,13 @@
+flask
+flask-cors
+numpy
+sounddevice
+soundfile
+faster-whisper
+ollama
+edge-tts
+requests
+feedparser
+pvporcupine
+werkzeug
+
